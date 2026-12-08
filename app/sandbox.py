@@ -182,6 +182,19 @@ def apply_edits_to_copy(
         raise
 
 
+def preview_unified_diff(
+    repo_root: str | Path,
+    edits: Optional[Sequence[ProposedEdit]] = None,
+) -> str:
+    """Validate edits against repo_root and compute unified diff without modifying any files."""
+    root = Path(repo_root).resolve()
+    if not root.exists() or not root.is_dir():
+        raise FileNotFoundError(f"Repository root does not exist or is not a directory: {root}")
+
+    unified_diff, _ = _stage_and_apply_edits(root, edits, write=False)
+    return unified_diff
+
+
 def run_tests_in_sandbox(
     repo_root: str | Path,
     edits: Optional[Sequence[ProposedEdit]] = None,
