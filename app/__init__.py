@@ -1,0 +1,1 @@
+"""Codebase assistant core package."""
