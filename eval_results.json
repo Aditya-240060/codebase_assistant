@@ -1,0 +1,50 @@
+{
+  "harness_mode": "enhanced",
+  "issues_file": "/home/aditya-ahirwar/codebase_assistant/data/benchmark_issues.json",
+  "results": [
+    {
+      "issue_id": "itsdangerous__f966a62e4c",
+      "repo_name": "pallets/itsdangerous",
+      "harness_mode": "enhanced",
+      "passed": true,
+      "sandbox_passed": true,
+      "applied": false,
+      "steps_used": 13,
+      "input_tokens": 59594,
+      "output_tokens": 3821,
+      "estimated_cost_usd": 0.0274307,
+      "duration_seconds": 64.7,
+      "budget_exceeded": false,
+      "stop_reason": null,
+      "error": null,
+      "unified_diff": "--- a/src/itsdangerous/signer.py\n+++ b/src/itsdangerous/signer.py\n@@ -41,9 +41,7 @@\n     #: SHA-512, but can be changed to any other function in the hashlib\n     #: module.\n     #:\n-    #: .. versionchanged:: 1.0\n-    #:     The default was changed from SHA-1 to SHA-512.\n-    default_digest_method = staticmethod(hashlib.sha512)\n+    default_digest_method = staticmethod(hashlib.sha1)\n \n     def __init__(self, digest_method=None):\n         if digest_method is None:\n@@ -80,11 +78,7 @@\n     #: SHA-512 but can be changed to any other function in the hashlib\n     #: module.\n     #:\n-    #: .. versionchanged:: 1.0\n-    #:     The default was changed from SHA-1 to SHA-512.\n-    #:\n-    #: .. versionadded:: 0.14\n-    default_digest_method = staticmethod(hashlib.sha512)\n+    default_digest_method = staticmethod(hashlib.sha1)\n \n     #: Controls how the key is derived. The default is Django-style\n     #: concatenation. Possible values are ``concat``, ``django-concat``\n--- a/src/itsdangerous/serializer.py\n+++ b/src/itsdangerous/serializer.py\n@@ -55,6 +55,7 @@\n         serializer_kwargs=None,\n         signer=None,\n         signer_kwargs=None,\n+        fallback_signers=None,\n     ):\n         self.secret_key = want_bytes(secret_key)\n         self.salt = want_bytes(salt)\n@@ -67,6 +68,7 @@\n         self.signer = signer\n         self.signer_kwargs = signer_kwargs or {}\n         self.serializer_kwargs = serializer_kwargs or {}\n+        self.fallback_signers = fallback_signers or []\n \n     def load_payload(self, payload, serializer=None):\n         \"\"\"Loads the encoded object. This function raises\n@@ -128,7 +130,21 @@\n         signature validation fails.\n         \"\"\"\n         s = want_bytes(s)\n-        return self.load_payload(self.make_signer(salt).unsign(s))\n+        try:\n+            return self.load_payload(self.make_signer(salt).unsign(s))\n+        except BadSignature:\n+            for fallback in self.fallback_signers:\n+                if isinstance(fallback, dict):\n+                    kwargs = self.signer_kwargs.copy()\n+                    kwargs.update(fallback)\n+                    signer = self.signer(self.secret_key, salt=salt or self.salt, **kwargs)\n+                else:\n+                    signer = fallback\n+                try:\n+                    return self.load_payload(signer.unsign(s))\n+                except BadSignature:\n+                    pass\n+            raise\n \n     def load(self, f, salt=None):\n         \"\"\"Like :meth:`loads` but loads from a file.\"\"\"\n"
+    },
+    {
+      "issue_id": "click__c53d3732b9",
+      "repo_name": "pallets/click",
+      "harness_mode": "enhanced",
+      "passed": false,
+      "sandbox_passed": false,
+      "applied": false,
+      "steps_used": 15,
+      "input_tokens": 62002,
+      "output_tokens": 1776,
+      "estimated_cost_usd": 0.0230406,
+      "duration_seconds": 77.05,
+      "budget_exceeded": true,
+      "stop_reason": "Step budget reached (15/15)",
+      "error": null,
+      "unified_diff": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -3270,8 +3270,27 @@\n \n     def get_error_hint(self, ctx: Context | None) -> str:\n         result = super().get_error_hint(ctx)\n-        if self.show_envvar and self.envvar is not None:\n-            result += f\" (env var: '{self.envvar}')\"\n+        if self.show_envvar:\n+            envvar = self.envvar\n+\n+            if envvar is None and ctx is not None:\n+                if (\n+                    self.allow_from_autoenv\n+                    and ctx.auto_envvar_prefix is not None\n+                    and self.name\n+                ):\n+                    envvar = f\"{ctx.auto_envvar_prefix}_{self.name.upper()}\"\n+\n+            if envvar:\n+                if isinstance(envvar, str):\n+                    envvars = (envvar,)\n+                else:\n+                    envvars = tuple(str(d) for d in envvar if d)\n+\n+                if envvars:\n+                    envvar_str = \", \".join(envvars)\n+                    result += f\" (env var: '{envvar_str}')\"\n+\n         return result\n \n     def _parse_decls(\n"
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "passed_count": 1,
+    "sandbox_verified_pass_count": 1,
+    "success_rate": 0.5,
+    "avg_steps": 14.0,
+    "avg_cost_usd": 0.025236,
+    "avg_duration_seconds": 70.88,
+    "total_cost_usd": 0.050471
+  }
+}

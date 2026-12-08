@@ -1,0 +1,222 @@
+[
+  {
+    "issue_id": "itsdangerous__f966a62e4c",
+    "repo_name": "pallets/itsdangerous",
+    "repo_url": "https://github.com/pallets/itsdangerous.git",
+    "buggy_commit": "2ef8fe08c159de9f1232dbab86f8606aecd6392b",
+    "fix_commit": "f966a62e4c0031b885566b529cc33fe9f6ae9f18",
+    "issue_title": "Added fallback signers and switch back to sha1",
+    "issue_description": "Added fallback signers and switch back to sha1",
+    "test_file": "tests/test_itsdangerous/test_serializer.py",
+    "test_cmd": "pytest -q tests/test_itsdangerous/test_serializer.py"
+  },
+  {
+    "issue_id": "click__c53d3732b9",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "bb695aaecdef95832d167fc1d508921745aa824e",
+    "fix_commit": "c53d3732b98c764932e146c007146ad402acb229",
+    "issue_title": "Fix `show_envvar` output for a sequence or an empty `envvar`",
+    "issue_description": "Fix `show_envvar` output for a sequence or an empty `envvar`",
+    "test_file": "tests/test_options.py",
+    "test_cmd": "pytest -q tests/test_options.py"
+  },
+  {
+    "issue_id": "click__f67c2bb6c2",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "6d5bac5c712195cbfa9666ba0ecbf0573cdea356",
+    "fix_commit": "f67c2bb6c2f055c1c7a57cd46c3697fc26a7742e",
+    "issue_title": "Fix short help abbreviation",
+    "issue_description": "Fix short help abbreviation",
+    "test_file": "tests/test_utils/test_make_default_short_help.py",
+    "test_cmd": "pytest -q tests/test_utils/test_make_default_short_help.py"
+  },
+  {
+    "issue_id": "click__f25f697a43",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "86949d19b930ef68a45566544cb4b9508d895d0d",
+    "fix_commit": "f25f697a439acc2b0d84aa8f5413330f4e2e75cf",
+    "issue_title": "List every argument in the `Positional arguments` help section",
+    "issue_description": "List every argument in the `Positional arguments` help section\n\nCloup already renders the section this way: https://github.com/janluke/cloup/issues/210",
+    "test_file": "tests/test_arguments.py",
+    "test_cmd": "pytest -q tests/test_arguments.py"
+  },
+  {
+    "issue_id": "click__f58ca3e814",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "420c8fb44eeadb537cae69d2fee3796e808558dd",
+    "fix_commit": "f58ca3e81424a35626c8a475eb59ab95589008ce",
+    "issue_title": "Fix `copy`, `deepcopy` and `pickle` of `Sentinel` members",
+    "issue_description": "Fix `copy`, `deepcopy` and `pickle` of `Sentinel` members",
+    "test_file": "tests/test_utils/test_sentinel.py",
+    "test_cmd": "pytest -q tests/test_utils/test_sentinel.py"
+  },
+  {
+    "issue_id": "click__047adef258",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "00e592cea702e0b2caa0dee42489fdb1c22cd845",
+    "fix_commit": "047adef258fc25566163ffc3efd14effc0ef7352",
+    "issue_title": "Preserve declaration order of help option names",
+    "issue_description": "Preserve declaration order of help option names\n\nCo-authored-by: Jochen Sprickerhof <git@jochen.sprickerhof.de>",
+    "test_file": "tests/test_commands.py",
+    "test_cmd": "pytest -q tests/test_commands.py"
+  },
+  {
+    "issue_id": "click__07c909f23f",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "7925a3410d7098c28cfca3b2baa6c852666bbd14",
+    "fix_commit": "07c909f23f0f83b5ca137c167b9a134d66201f67",
+    "issue_title": "Validate style() color arguments, fix explicit black color argument",
+    "issue_description": "Validate style() color arguments, fix explicit black color argument",
+    "test_file": "tests/test_utils/test_style.py",
+    "test_cmd": "pytest -q tests/test_utils/test_style.py"
+  },
+  {
+    "issue_id": "click__93ba0075f4",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "240603f240a9ff179d834fede836060d897c6980",
+    "fix_commit": "93ba0075f4881b858b61f89a753c7c10e330027e",
+    "issue_title": "Strip ANSI from `confirm()` and `prompt()` when the stream don't support them",
+    "issue_description": "Strip ANSI from `confirm()` and `prompt()` when the stream don't support them\n\nCloses #3572\nRefs #2969",
+    "test_file": "tests/test_termui.py",
+    "test_cmd": "pytest -q tests/test_termui.py"
+  },
+  {
+    "issue_id": "click__6f85d26dcd",
+    "repo_name": "pallets/click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "buggy_commit": "df2e5ed8c4e89f51ff4eddb9600d913083613e62",
+    "fix_commit": "6f85d26dcd50c1745e81040ed4f2b61f8bf293cf",
+    "issue_title": "Do not trigger a `BytesWarning` under `python -bb`",
+    "issue_description": "Do not trigger a `BytesWarning` under `python -bb`\n\nCloses #2877",
+    "test_file": "tests/test_types.py",
+    "test_cmd": "pytest -q tests/test_types.py"
+  },
+  {
+    "issue_id": "packaging__5a7d3386d2",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "a00861f4cb12f5705a95e277862cdcd7387abfde",
+    "fix_commit": "5a7d3386d2777180a381eb947f21293124ce8df5",
+    "issue_title": "fix(requirements): parse === followed by a spaced specifier (#1531)",
+    "issue_description": "fix(requirements): parse === followed by a spaced specifier (#1531)\n\nThe SpecifierSet fast path skipped any specifier list containing ===, so\nthe token loop parsed it and the === token took the comma and the next\noperator. SpecifierSet splits on commas in both paths, so the exclusion\nis not needed.\n\nFixes #1500\n\nAssisted-by: ClaudeCode:claude-fable-5-2",
+    "test_file": "tests/test_requirements.py",
+    "test_cmd": "pytest -q tests/test_requirements.py"
+  },
+  {
+    "issue_id": "packaging__8efde605cc",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "8e21512a575ff7cab33e15f77d5f67f278271f07",
+    "fix_commit": "8efde605cc2666f4ab75e028b578b395ba288401",
+    "issue_title": "fix(dependency-groups): report self-inclusion for unnormalized spellings (#1519)",
+    "issue_description": "fix(dependency-groups): report self-inclusion for unnormalized spellings (#1519)\n\n_validate() normalizes the include name before testing it against the\ninclude stack, but passed the raw item.include_group to\nCyclicDependencyGroup. The exception branches on include_group == group\nwhere group is already normalized, so a self-include spelled differently\n(e.g. \"A\" for group \"a\", or \"A_B\" for \"a.b\") fell into the two-node\ntemplate and reported a cycle between two names that are one group.\n\nPass the normalized name so the diagnostic matches the cycle actually\ndetected.\n\nCo-authored-by: kun654 <273006726+kun654@users.noreply.github.com>",
+    "test_file": "tests/test_dependency_groups.py",
+    "test_cmd": "pytest -q tests/test_dependency_groups.py"
+  },
+  {
+    "issue_id": "packaging__7d0611d420",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "491af5d517cdf6d72c2cf754f6eafd247ab8f559",
+    "fix_commit": "7d0611d420c80d4da99eb5c254e7c4acdbabbe30",
+    "issue_title": "feat: allow set of extras (#1438)",
+    "issue_description": "feat: allow set of extras (#1438)\n\n* feat(markers): evaluate extra markers against a set of extras\n\nAssisted-by: ClaudeCode:claude-fable-5-1\nAssisted-by: ClaudeCode:claude-opus-5-5\n\nClaudeCode:claude-opus-5-5\n\n* docs: clean up and shorten\n\nSigned-off-by: Henry Schreiner <henryfs@princeton.edu>\n\n* fix(markers): evaluate empty extra set like the empty string\n\nAssisted-by: ClaudeCode:claude-opus-5-5\n\n---------\n\nSigned-off-by: Henry Schreiner <henryfs@princeton.edu>",
+    "test_file": "tests/test_markers.py",
+    "test_cmd": "pytest -q tests/test_markers.py"
+  },
+  {
+    "issue_id": "packaging__491af5d517",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "a03bde12d560b16b175c336c373040347773ce03",
+    "fix_commit": "491af5d517cdf6d72c2cf754f6eafd247ab8f559",
+    "issue_title": "fix(markers): keep chained & and | markers flat (#1510)",
+    "issue_description": "fix(markers): keep chained & and | markers flat (#1510)\n\n* fix(markers): keep chained & and | markers flat\n\nCombining markers with & or | wrapped both sides in a new group each\ntime, so long chains nested one level per operation. str(), hash(),\nevaluate() and pickling then hit RecursionError. Now a side that only\nuses the same operator is spliced in, and mixed groups keep their\nparentheses.\n\nAssisted-by: ClaudeCode:claude-opus-5-5\n\n* test(markers): cover splicing a parenthesized group\n\nAssisted-by: ClaudeCode:claude-opus-5-5\n\n* refactor(markers): move splice helper to module level\n\nAssisted-by: ClaudeCode:claude-opus-5-5",
+    "test_file": "tests/test_markers.py",
+    "test_cmd": "pytest -q tests/test_markers.py"
+  },
+  {
+    "issue_id": "packaging__cd91074b05",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "15d35165020680d21772aea2a552c00dab30ed11",
+    "fix_commit": "cd91074b050056e2013c08611370abb4138165e7",
+    "issue_title": "fix(ranges): preserve overlapping literal pre-release opt-in (#1511)",
+    "issue_description": "fix(ranges): preserve overlapping literal pre-release opt-in (#1511)\n\n* fix(ranges): preserve overlapping literal pre-release opt-in\n\nPreserve the explicit filter opt-in of named prerelease literals inside ordinary bounds. Do not turn restored exclusions into explicit opt-ins, and cover both operation orders and later narrowing.\n\nAssisted-by: OpenAI Codex\n\n* Avoid repeated version coercion in range admission\n\nPass parsed versions into the structural admission helper and reuse the parsed value during range canonicalization, as requested in review.\n\nAssisted-by: OpenAI Codex",
+    "test_file": "tests/test_ranges.py",
+    "test_cmd": "pytest -q tests/test_ranges.py"
+  },
+  {
+    "issue_id": "packaging__8c37b0476f",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "7f843b213ba9a19b6d2d45be5c1be2397443996b",
+    "fix_commit": "8c37b0476f9406aa4578b853bbbcf7af1967d703",
+    "issue_title": "fix(licenses): Reject non-ASCII LicenseRefs before normalization (#1481)",
+    "issue_description": "fix(licenses): Reject non-ASCII LicenseRefs before normalization (#1481)\n\n* fix(licenses): Reject non-ASCII LicenseRefs before normalization\n\n* test(licenses): move non-ASCII LicenseRef tests and clarify error\n\nAssisted-by: ClaudeCode:claude-opus-5-5\n\n---------\n\nCo-authored-by: Henry Schreiner <henryfs@princeton.edu>",
+    "test_file": "tests/test_licenses.py",
+    "test_cmd": "pytest -q tests/test_licenses.py"
+  },
+  {
+    "issue_id": "packaging__b1c439b0f1",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "984e438362464a05da2a4fa31f0497ad7654c4db",
+    "fix_commit": "b1c439b0f1fb1a8c541a5f0770946983c5d38b8c",
+    "issue_title": "fix: inherited metadata class field validation and serialization (#1454)",
+    "issue_description": "fix: inherited metadata class field validation and serialization (#1454)\n\nUse the core Metadata class as the field schema so that subclasses do not\nreject inherited fields or omit their headers when writing RFC822 metadata.\nKeep instance attribute access for validation and value retrieval.\n\nCover both factories and both validation modes with subclass round trips.\n\nAssisted-by: OpenAI Codex",
+    "test_file": "tests/test_metadata.py",
+    "test_cmd": "pytest -q tests/test_metadata.py"
+  },
+  {
+    "issue_id": "packaging__31b2d01319",
+    "repo_name": "pypa/packaging",
+    "repo_url": "https://github.com/pypa/packaging.git",
+    "buggy_commit": "bddb69038b25b974bdf27d06d500dc05b1f8f97e",
+    "fix_commit": "31b2d0131910196c9ef494a6ce2d0b12354efad6",
+    "issue_title": "fix(dependency-groups): collect includes from malformed groups (#1492)",
+    "issue_description": "fix(dependency-groups): collect includes from malformed groups (#1492)\n\nCo-authored-by: r266-tech <r266-tech@users.noreply.github.com>",
+    "test_file": "tests/test_dependency_groups.py",
+    "test_cmd": "pytest -q tests/test_dependency_groups.py"
+  },
+  {
+    "issue_id": "pluggy__4d6b10d28b",
+    "repo_name": "pytest-dev/pluggy",
+    "repo_url": "https://github.com/pytest-dev/pluggy.git",
+    "buggy_commit": "0224f79fc75efadaafe24dbab9deee2ff616ecd7",
+    "fix_commit": "4d6b10d28b7af1b0a64e19cd2a709d519f2e06f4",
+    "issue_title": "Fix declined entry point distribution tracking",
+    "issue_description": "Fix declined entry point distribution tracking",
+    "test_file": "testing/test_pluginmanager.py",
+    "test_cmd": "pytest -q testing/test_pluginmanager.py"
+  },
+  {
+    "issue_id": "pluggy__d57da1442a",
+    "repo_name": "pytest-dev/pluggy",
+    "repo_url": "https://github.com/pytest-dev/pluggy.git",
+    "buggy_commit": "09fabb162b8f84af0292b827c94e0149b82d448a",
+    "fix_commit": "d57da1442a474789b2b7a09dfbcddeba3482aabc",
+    "issue_title": "Keep hook tracing from crashing on impostor values (#792)",
+    "issue_description": "Keep hook tracing from crashing on impostor values (#792)\n\nChoose the rendering from type(), since isinstance() trusts __class__ and\na Mock(spec=str) or Mock(spec=dict) claims a type whose methods it lacks.\nPass an explicit empty mapping after a hook result, so a dict result is\ntraced as the result instead of as call arguments. Route value formatting\nthrough the same failure guard as str() and repr().\n\nCo-Authored-By: Claude Opus 5.5 via Claude Code <noreply@anthropic.com>",
+    "test_file": "testing/test_tracer.py",
+    "test_cmd": "pytest -q testing/test_tracer.py"
+  },
+  {
+    "issue_id": "pluggy__50585e0794",
+    "repo_name": "pytest-dev/pluggy",
+    "repo_url": "https://github.com/pytest-dev/pluggy.git",
+    "buggy_commit": "78e3f45d6c18a6efe6c46a2a79b63073f45a44bd",
+    "fix_commit": "50585e07949e7d48f89a21e8e200fdcb2cfe8617",
+    "issue_title": "Drop entry-point distribution info when unregistering a plugin",
+    "issue_description": "Drop entry-point distribution info when unregistering a plugin\n\nKey the recorded distributions by plugin name instead of keeping a\nlist of (plugin, dist) tuples. unregister() pops the name, so the\nlisting no longer shows unloaded plugins, and reloading an entry point\noverwrites its slot instead of appending a duplicate.\n\nThe _name2plugin cleanup becomes an is_blocked() check plus a pop: the\nold truthiness guard only had to keep a blocked name's marker, and the\nassert only narrowed the type for mypy. test_unregister_blocked now\nchecks that the block survives.\n\nFixes #763.\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>",
+    "test_file": "testing/test_pluginmanager.py",
+    "test_cmd": "pytest -q testing/test_pluginmanager.py"
+  }
+]

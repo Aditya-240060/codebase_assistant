@@ -224,6 +224,8 @@ def run_tests_in_sandbox(
             "HOME=/tmp",
             "-e",
             "PYTHONDONTWRITEBYTECODE=1",
+            "-e",
+            "PYTHONPATH=/workspace/src:/workspace",
             "-v",
             f"{temp_dir}:/workspace",
             "-w",
